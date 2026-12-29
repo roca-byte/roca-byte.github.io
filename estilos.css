@@ -191,10 +191,29 @@ h2 {
 
 /* ---- Apps ---- */
 .apps { background: #fff; --fondo-seccion: #fff; }
-.apps-lista { display: grid; gap: 3rem; }
-.app { border-top: 3px solid var(--teal); padding-top: 1.25rem; }
+.app, .suite { border-top: 3px solid var(--teal); padding-top: 1.25rem; }
+
+/* La suite: cabecera a la izquierda, las seis apps a la derecha */
+.suite { display: grid; gap: 2rem; }
+.suite-cab h3 { margin: 0 0 .15rem; font-size: 1.9rem; font-weight: 800; font-stretch: 112%; }
+.suite-cab p { margin: 0 0 .9rem; color: var(--muted); max-width: 42ch; }
+.suite-cab p:last-child { margin-bottom: 0; }
+.modulos { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; }
+.modulos li { padding-left: 1.4rem; border-left: 2px solid rgba(44, 179, 174, .45); }
+.modulos h4 { margin: 0 0 .25rem; font-size: 1.1rem; font-weight: 700; font-stretch: 106%; }
+.modulos h4 a { color: var(--teal-ink); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.modulos h4 a:hover { color: var(--ink); }
+.modulos p { margin: 0; color: var(--muted); font-size: .97rem; }
+.suite > .extra, .suite > .ver { grid-column: 1 / -1; }
+.suite > .extra { margin: 0; font-weight: 600; max-width: 62ch; }
+.suite > .ver { margin-top: -1.25rem; }
+.aparte { margin-top: 3.5rem; max-width: 34rem; }
+@media (min-width: 900px) {
+  .suite { grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: 2.5rem 3.5rem; align-items: start; }
+  .modulos { grid-template-columns: 1fr 1fr; gap: 1.75rem 2.5rem; }
+}
 .app h3 { margin: 0 0 .15rem; font-size: 1.6rem; font-weight: 800; font-stretch: 110%; }
-.app .para { margin: 0 0 .75rem; color: var(--teal-ink); font-weight: 600; font-size: .97rem; }
+.app .para, .suite-cab .para { margin: 0 0 .9rem; color: var(--teal-ink); font-weight: 600; font-size: .97rem; max-width: none; }
 .app p { margin: 0 0 .6rem; color: var(--muted); max-width: 44ch; }
 .app .extra { color: var(--ink); font-weight: 600; }
 .app a.ver {
@@ -203,7 +222,6 @@ h2 {
   text-decoration-thickness: 2px; text-underline-offset: 4px;
 }
 .app a.ver:hover { color: var(--ink); }
-@media (min-width: 760px) { .apps-lista { grid-template-columns: 1fr 1fr; gap: 3.5rem; } }
 
 /* ---- Quién soy ---- */
 .yo { --fondo-seccion: var(--paper); }

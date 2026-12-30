@@ -272,3 +272,9 @@ footer a { text-decoration-color: rgba(44, 179, 174, .6); text-underline-offset:
   * { animation: none !important; transition: none !important; }
   .riel-lleno { transform: scaleY(1) !important; }
 }
+
+/* Franja aparte para Barber-Turnos, fuera del enfoque de calidad y datos */
+section.otra-app { padding: 2rem 0; background: var(--paper); border-top: 1px solid rgba(19, 34, 53, .1); }
+.otra-app p { margin: 0; color: var(--muted); font-size: 1.05rem; }
+.otra-app a { color: var(--teal-ink); font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.otra-app a:hover { color: var(--ink); }

@@ -288,3 +288,8 @@ section.otra-app { padding: 2rem 0; background: var(--paper); border-top: 1px so
   .gratis { grid-template-columns: 1fr 1fr; gap: 2.5rem 3.5rem; }
   .gratis .adaptar { grid-column: 1 / -1; }
 }
+
+/* Fiverr como opción secundaria debajo del botón de WhatsApp */
+.contacto .fiverr { margin: 1.25rem 0 0; font-size: 1rem; color: var(--dim); }
+.contacto .fiverr a { color: #fff; font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.contacto .fiverr a:hover { color: #3be07a; }

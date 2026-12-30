@@ -298,3 +298,4 @@ section.otra-app { padding: 2rem 0; background: var(--paper); border-top: 1px so
 .hero p.hero-fiverr { margin: 1.25rem 0 0; font-size: 1rem; color: var(--dim); }
 .hero-fiverr a { color: #fff; font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .hero-fiverr a:hover { color: #3be07a; }
+.faq details p a { color: var(--teal-ink); font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 3px; }

@@ -299,3 +299,35 @@ section.otra-app { padding: 2rem 0; background: var(--paper); border-top: 1px so
 .hero-fiverr a { color: #fff; font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .hero-fiverr a:hover { color: #3be07a; }
 .faq details p a { color: var(--teal-ink); font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+
+/* ---- Enero 2027: portada estilo portadas de Fiverr ---- */
+.hero { background: linear-gradient(120deg, #0ea5e9 0%, #1d6fe0 55%, #1d4ed8 100%); }
+.hero h1 { text-transform: uppercase; font-weight: 900; max-width: none; letter-spacing: -.01em; }
+.hero h1 .h1-a { display: block; }
+.hero h1 .h1-b { display: inline-block; margin-top: .3rem; padding: .08em .3em .12em; background: #fff; color: #1d4ed8; border-radius: .18em; }
+.hero p.entrada { color: #e6f0ff; }
+.tildes { list-style: none; margin: 0 0 2rem; padding: 0; display: grid; gap: .7rem; }
+.tildes li { position: relative; padding-left: 2.2rem; font-weight: 700; font-size: 1.15rem; }
+.tildes li::before { content: "✓"; position: absolute; left: 0; top: -.05rem; width: 1.55rem; height: 1.55rem; border-radius: 50%; background: #facc15; color: var(--navy); display: grid; place-items: center; font-size: .95rem; font-weight: 900; }
+.hero .secundario { color: #fff; text-decoration-color: #facc15; }
+.hero-fiverr a { color: #fff; }
+.hero-foto { display: flex; justify-content: center; }
+.hero-foto img { width: min(80vw, 22rem); height: auto; border-radius: 50% 50% 0 0; background: rgba(255,255,255,.18); }
+@media (min-width: 900px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr) 24rem; }
+  .hero-foto img { width: 24rem; }
+}
+/* Diagnóstico gratis */
+.diagnostico { --fondo-seccion: var(--paper); }
+.form-diag { display: grid; gap: 1rem; max-width: 40rem; }
+.form-diag label { display: grid; gap: .35rem; font-weight: 700; }
+.form-diag input, .form-diag textarea { font: inherit; padding: .75rem .9rem; border: 1.5px solid #b9c7d6; border-radius: .6rem; background: #fff; color: var(--ink); }
+.form-diag input:focus, .form-diag textarea:focus { border-color: var(--teal); outline: none; }
+.form-diag button { justify-self: start; border: 0; cursor: pointer; font: inherit; }
+.form-diag .invalido { border-color: #d14343; }
+.nota-form { margin: 0; color: var(--muted); font-size: .95rem; }
+@media (min-width: 700px) { .form-diag { grid-template-columns: 1fr 1fr; } .form-diag .ancho, .form-diag button, .nota-form { grid-column: 1 / -1; } }
+/* WhatsApp fijo en celular */
+.wa-flotante { position: fixed; right: 1rem; bottom: 1rem; z-index: 50; width: 3.6rem; height: 3.6rem; border-radius: 50%; background: var(--wa); color: #06231a; display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+.wa-flotante svg { width: 2rem; height: 2rem; }
+@media (min-width: 900px) { .wa-flotante { display: none; } }

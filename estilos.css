@@ -273,9 +273,7 @@ footer a { text-decoration-color: rgba(44, 179, 174, .6); text-underline-offset:
   .riel-lleno { transform: scaleY(1) !important; }
 }
 
-/* Franja aparte para Barber-Turnos, fuera del enfoque de calidad y datos */
-
-/* Apps gratis aparte de la suite: MASH Check y Control de Gastos */
+/* App gratis aparte de la suite: MASH Check */
 .gratis { margin-top: 3.5rem; display: grid; gap: 2.5rem; }
 .gratis .adaptar { margin: 0; font-weight: 600; }
 .gratis .adaptar a { color: var(--teal-ink); text-decoration-thickness: 2px; text-underline-offset: 4px; }

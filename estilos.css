@@ -48,6 +48,7 @@ section[id], header[id] { scroll-margin-top: 4.5rem; }
 }
 .marca { display: flex; align-items: center; gap: .6rem; text-decoration: none; flex: none; }
 .marca img { width: 2.25rem; height: 2.25rem; border-radius: 9px; }
+.marca img.marca-logo { display: block; width: clamp(6.5rem, 35vw, 10rem); height: auto; border-radius: 0; }
 .marca span { font-weight: 700; font-stretch: 112%; font-size: 1.1rem; }
 .menu { display: none; margin-left: auto; gap: 1.6rem; }
 .menu a {
@@ -230,6 +231,7 @@ h2 {
 .yo p:first-of-type { color: var(--ink); font-size: 1.2rem; }
 .yo-firma { display: flex; align-items: center; gap: 1rem; }
 .yo-firma img { width: 4.5rem; height: 4.5rem; border-radius: 14px; flex: none; }
+.yo-firma img.firma-logo { height: auto; border-radius: 0; }
 .yo-firma b { display: block; font-size: 1.1rem; font-stretch: 108%; }
 .yo-firma span { color: var(--muted); font-size: .95rem; }
 @media (min-width: 860px) { .yo-grid { grid-template-columns: minmax(0, 1fr) 14rem; gap: 3.5rem; } }

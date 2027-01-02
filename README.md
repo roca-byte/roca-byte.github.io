@@ -1,5 +1,5 @@
 # Roca-Byte
 
-Página de presentación de Roca-Byte: servicios, apps y contacto.
+Página de presentación de Roca-Byte: diseño web, aplicaciones para pymes, proyectos propios y contacto.
 
-Se ve en https://roca-byte.github.io/
+Sitio: https://roca-byte.github.io/

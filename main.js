@@ -32,21 +32,21 @@
       base:'Hola Maximiliano, vi la página de Roca-Byte',
       from:function(s){return 'Hola Maximiliano, vengo de '+s+' y vi la página de Roca-Byte';},
       ask:'. Quería consultarte por ', topic:'adaptar una app',
-      assessment:'. Quiero el diagnóstico gratis.\n\n', name:'Nombre: ', company:'Empresa o rubro: ', need:'Qué necesito ordenar: '
+      assessment:'. Quiero el diagnóstico gratis.\n\n', name:'Nombre: ', company:'Empresa o rubro: ', need:'Qué necesito crear o mejorar: '
     },
     en: {
       sources:{linkedin:'LinkedIn',whatsapp:'your WhatsApp status',estado:'your WhatsApp status',fiverr:'Fiverr',github:'GitHub',qr:'the QR code',mail:'your email'},
       base:'Hello Maximiliano, I saw the Roca-Byte website',
       from:function(s){return 'Hello Maximiliano, I came from '+s+' and saw the Roca-Byte website';},
       ask:'. I would like to ask about ', topic:'adapting an app',
-      assessment:'. I would like the free assessment.\n\n', name:'Name: ', company:'Company or industry: ', need:'What I need to organize: '
+      assessment:'. I would like the free assessment.\n\n', name:'Name: ', company:'Company or industry: ', need:'What I need to create or improve: '
     },
     'pt-BR': {
       sources:{linkedin:'LinkedIn',whatsapp:'seu status do WhatsApp',estado:'seu status do WhatsApp',fiverr:'Fiverr',github:'GitHub',qr:'o código QR',mail:'seu e-mail'},
       base:'Olá Maximiliano, vi o site da Roca-Byte',
       from:function(s){return 'Olá Maximiliano, cheguei por '+s+' e vi o site da Roca-Byte';},
       ask:'. Gostaria de consultar sobre ', topic:'adaptar um aplicativo',
-      assessment:'. Gostaria do diagnóstico gratuito.\n\n', name:'Nome: ', company:'Empresa ou setor: ', need:'O que preciso organizar: '
+      assessment:'. Gostaria do diagnóstico gratuito.\n\n', name:'Nome: ', company:'Empresa ou setor: ', need:'O que preciso criar ou melhorar: '
     }
   };
   var m=messages[locale]||messages['es-AR'];
